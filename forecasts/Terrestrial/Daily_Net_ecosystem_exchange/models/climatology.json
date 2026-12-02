@@ -61,10 +61,10 @@
   "properties": {
     "title": "climatology",
     "description": "All forecasts for the Daily_Net_ecosystem_exchange variable for the climatology model. Information for the model is provided as follows: Historical DOY mean and sd.  Assumes normal distribution.\n                                    The model predicts this variable at the following sites: KONZ, MLBS, GRSM, LENO, ABBY, NIWO, DELA, LAJA, MOAB, PUUM, TEAK, TOOL, UKFS, UNDE, WOOD, WREF, YELL, CLBJ, GUAN, DSNY, BONA, ORNL, BARR, DCFS, HARV, KONA, HEAL, DEJU, NOGP, OSBS, TALL, TREE, STEI, SJER, JORN, BART, RMNP, SERC, CPER, SCBI, JERC, OAES, BLAN, ONAQ, STER, SRER, SOAP.\n                                    Forecasts are the raw forecasts that includes all ensemble members or distribution parameters. Due to the size of the raw forecasts, we recommend accessing the forecast summaries or scores to analyze forecasts (unless you need the individual ensemble members)",
-    "datetime": "2026-11-30T00:00:00Z",
-    "updated": "2026-11-30T00:00:00Z",
+    "datetime": "2026-12-01T00:00:00Z",
+    "updated": "2026-12-01T00:00:00Z",
     "start_datetime": "2023-11-15T00:00:00Z",
-    "end_datetime": "2027-01-04T00:00:00Z",
+    "end_datetime": "2027-01-05T00:00:00Z",
     "providers": [
       {
         "url": "https://github.com/eco4cast/neon4cast-ci/blob/main/baseline_models/models/aquatics_persistenceRW.R",
