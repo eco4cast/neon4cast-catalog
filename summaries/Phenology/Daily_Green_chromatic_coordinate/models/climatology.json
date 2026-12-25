@@ -61,10 +61,10 @@
   "properties": {
     "title": "climatology",
     "description": "All summaries for the Daily_Green_chromatic_coordinate variable for the climatology model. Information for the model is provided as follows: Historical DOY mean and sd.  Assumes normal distribution.\n                                    The model predicts this variable at the following sites: CPER, OAES, JERC, SRER, ONAQ, SOAP, STER, BLAN, SCBI, TALL, RMNP, STEI, SJER, JORN, SERC, BART, TREE, TEAK, UKFS, UNDE, HARV, DCFS, HEAL, CLBJ, WOOD, BONA, YELL, DEJU, DSNY, ORNL, NOGP, KONA, BARR, GUAN, OSBS, WREF, TOOL, MOAB, GRSM, DELA, NIWO, ABBY, PUUM, KONZ, LENO, LAJA, MLBS.\n                                    Summaries are the forecasts statistics of the raw forecasts (i.e., mean, median, confidence intervals)",
-    "datetime": "2026-12-22T00:00:00Z",
-    "updated": "2026-12-22T00:00:00Z",
+    "datetime": "2026-12-24T00:00:00Z",
+    "updated": "2026-12-24T00:00:00Z",
     "start_datetime": "2021-01-01T00:00:00Z",
-    "end_datetime": "2027-01-26T00:00:00Z",
+    "end_datetime": "2027-01-28T00:00:00Z",
     "providers": [
       {
         "url": "https://github.com/eco4cast/neon4cast-ci/blob/main/baseline_models/models/aquatics_persistenceRW.R",
