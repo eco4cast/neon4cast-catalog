@@ -48,10 +48,10 @@
   "properties": {
     "title": "heat_balance_relax",
     "description": "All summaries for the Daily_Water_temperature variable for the heat_balance_relax model. Information for the model is provided as follows: Each site is treated as one well mixed water volume. Its temperature relaxes towards the equilibrium temperature, the temperature at which the surface heat balance (solar and long-wave radiation, evaporation, convection) is zero for the weather of that day, and towards the temperature of inflowing water. Ten constants per site, such as effective depth, shading and wind exposure, are fitted to the past observations by regularised robust least squares. For a forecast, each of the 31 GEFS members drives the heat balance. The remaining model error is described by a fast and a slow first-order autoregressive process; a Kalman filter estimates both from the recent observations. The forecast is an ensemble of 248 members. The code and this description were written with the help of an AI assistant..\n                                    The model predicts this variable at the following sites: BARC, CRAM, CUPE, HOPB, KING, MART, MCDI, OKSR, POSE, PRIN, REDB, SUGG, WLOU, ARIK, BIGC, BLDE, FLNT, LECO, MAYF, MCRA, WALK, BLWA, CARI, COMO, GUIL, LIRO, PRLA, SYCA, TECR, TOMB, BLUE, LEWI, PRPO, TOOK.\n                                    Summaries are the forecasts statistics of the raw forecasts (i.e., mean, median, confidence intervals)",
-    "datetime": "2026-12-29T00:00:00Z",
-    "updated": "2026-12-29T00:00:00Z",
-    "start_datetime": "2027-02-02T00:00:00Z",
-    "end_datetime": "2027-02-02T00:00:00Z",
+    "datetime": "2026-12-30T00:00:00Z",
+    "updated": "2026-12-31T00:00:00Z",
+    "start_datetime": "2027-02-03T00:00:00Z",
+    "end_datetime": "2027-02-03T00:00:00Z",
     "providers": [
       {
         "url": "https://projects.ecoforecast.org/neon4cast-ci/",

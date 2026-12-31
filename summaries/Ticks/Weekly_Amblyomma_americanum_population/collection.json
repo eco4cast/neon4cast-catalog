@@ -26,21 +26,6 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/tg_humidity_lm.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/tg_lasso.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/tg_temp_lm.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
       "href": "./models/tg_XGBoost.json"
     },
     {
@@ -62,6 +47,26 @@
       "rel": "item",
       "type": "application/json",
       "href": "./models/tg_elasticNet.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/tg_temp_lm.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/tg_humidity_lm.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/tg_lasso.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/biogeo_zih.json"
     },
     {
       "rel": "item",
@@ -121,7 +126,7 @@
       "interval": [
         [
           "2021-06-07T00:00:00Z",
-          "2026-06-29T00:00:00Z"
+          "2027-12-27T00:00:00Z"
         ]
       ]
     }
