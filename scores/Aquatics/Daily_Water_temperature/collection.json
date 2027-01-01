@@ -21,11 +21,6 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/SWOT_AirTemp_RF.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
       "href": "./models/TSLM_seasonal_JM.json"
     },
     {
@@ -66,12 +61,12 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/BBTW.json"
+      "href": "./models/SWOT_AirTemp_RF.json"
     },
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/flareGOTM_noDA.json"
+      "href": "./models/BBTW.json"
     },
     {
       "rel": "item",
@@ -106,12 +101,12 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/wtemp_lm_model.json"
+      "href": "./models/tg_temp_lm_all_sites.json"
     },
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/tg_temp_lm_all_sites.json"
+      "href": "./models/flareGOTM_noDA.json"
     },
     {
       "rel": "item",
@@ -126,12 +121,22 @@
     {
       "rel": "item",
       "type": "application/json",
+      "href": "./models/wtemp_lm_model.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
       "href": "./models/GAM_air_wind.json"
     },
     {
       "rel": "item",
       "type": "application/json",
       "href": "./models/GLEON_JRabaey_temp_physics.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/bee_bake_RFModel_2024.json"
     },
     {
       "rel": "item",
@@ -146,6 +151,11 @@
     {
       "rel": "item",
       "type": "application/json",
+      "href": "./models/mlp1_wtempforecast_LF.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
       "href": "./models/tg_humidity_lm_all_sites.json"
     },
     {
@@ -156,27 +166,17 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/bee_bake_RFModel_2024.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/mlp1_wtempforecast_LF.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
       "href": "./models/tg_randfor.json"
     },
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/JorritsCrystalBall.json"
+      "href": "./models/acp_fableLM.json"
     },
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/acp_fableLM.json"
+      "href": "./models/JorritsCrystalBall.json"
     },
     {
       "rel": "item",
@@ -202,6 +202,11 @@
       "rel": "item",
       "type": "application/json",
       "href": "./models/flareSimstrat_noDA.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/flare_ler_baselines.json"
     },
     {
       "rel": "item",
@@ -247,11 +252,6 @@
       "rel": "item",
       "type": "application/json",
       "href": "./models/xgboost_parallel.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/flare_ler_baselines.json"
     },
     {
       "rel": "item",

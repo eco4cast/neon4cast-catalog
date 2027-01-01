@@ -41,6 +41,11 @@
     {
       "rel": "item",
       "type": "application/json",
+      "href": "./models/biogeo_zih.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
       "href": "./models/tg_SVM.json"
     },
     {
@@ -62,11 +67,6 @@
       "rel": "item",
       "type": "application/json",
       "href": "./models/tg_lasso.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/biogeo_zih.json"
     },
     {
       "rel": "item",

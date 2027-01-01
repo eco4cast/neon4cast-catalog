@@ -36,17 +36,22 @@
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/hotdeck.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
       "href": "./models/tg_tbats.json"
     },
     {
       "rel": "item",
       "type": "application/json",
       "href": "./models/GLEON_lm_lag_1day.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/hotdeck.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
+      "href": "./models/biogeo_zih.json"
     },
     {
       "rel": "item",
@@ -76,12 +81,17 @@
     {
       "rel": "item",
       "type": "application/json",
+      "href": "./models/tg_lasso.json"
+    },
+    {
+      "rel": "item",
+      "type": "application/json",
       "href": "./models/tg_temp_lm.json"
     },
     {
       "rel": "item",
       "type": "application/json",
-      "href": "./models/tg_lasso.json"
+      "href": "./models/wc_r3_prod.json"
     },
     {
       "rel": "item",
@@ -92,16 +102,6 @@
       "rel": "item",
       "type": "application/json",
       "href": "./models/tg_humidity_lm.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/biogeo_zih.json"
-    },
-    {
-      "rel": "item",
-      "type": "application/json",
-      "href": "./models/wc_r3_prod.json"
     },
     {
       "rel": "item",
@@ -171,7 +171,7 @@
       "interval": [
         [
           "2021-05-01T00:00:00Z",
-          "2027-02-03T00:00:00Z"
+          "2027-02-04T00:00:00Z"
         ]
       ]
     }
